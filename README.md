@@ -99,50 +99,6 @@ Explore which audio characteristics contribute most to the Random Forest model's
 
 Use the trained Logistic Regression model to predict the class and estimated hit probability of a hypothetical new song.
 
-## Repository Structure
-
-```text
-spotify-hit-prediction/
-├── Spotify_Hit_Prediction.ipynb
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
-## Getting Started
-
-### Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/spotify-hit-prediction.git
-cd spotify-hit-prediction
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Launch Jupyter Notebook
-
-```bash
-jupyter notebook Spotify_Hit_Prediction.ipynb
-```
-
-Run the notebook cells sequentially.
-
-An internet connection is required to download the dataset. If the automatic Kaggle download fails, download the dataset manually using the link provided above and update the data-loading cell.
-
-## What You Will Learn
-
-- How to approach a binary classification problem
-- How to explore and prepare real-world data
-- How to prevent data leakage during preprocessing
-- How to train machine learning classification models
-- How to evaluate and compare model performance
-- How to interpret feature importance
-- How to generate predictions on new observations
 
 ## Project Limitations
 
